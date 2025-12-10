@@ -1,0 +1,22 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "curl-cffi>=0.13.0",
+    "faiss-cpu>=1.7.4",
+    "fastapi>=0.104.1",
+    "numpy>=2.3.5",
+    "ollama>=0.6.1",
+    "pydantic>=2.12.5",
+    "requests>=2.32.5",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=5.1.2",
+    "tqdm>=4.67.1",
+    "uvicorn>=0.24.0",
+    "webvtt-py>=0.5.1",
+    "youtube-transcript-api>=1.2.3",
+    "yt-dlp>=2025.11.12",
+]

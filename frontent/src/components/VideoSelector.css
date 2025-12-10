@@ -1,0 +1,163 @@
+.video-selector {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.video-selector-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.video-selector-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.current-video {
+  font-size: 13px;
+  color: #666;
+}
+
+.current-video .video-id {
+  font-family: monospace;
+  background: #f0f0f0;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #e53935;
+}
+
+.video-selector-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.video-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.video-input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+.video-input.error {
+  border-color: #d32f2f;
+}
+
+.video-input.error:focus {
+  box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-load,
+.btn-clear {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-load {
+  background: #1976d2;
+  color: white;
+}
+
+.btn-load:hover {
+  background: #1565c0;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(25, 118, 210, 0.2);
+}
+
+.btn-load:active {
+  transform: translateY(0);
+}
+
+.btn-clear {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.btn-clear:hover {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 13px;
+  padding: 8px 12px;
+  background: #ffebee;
+  border-radius: 4px;
+  border-left: 3px solid #d32f2f;
+}
+
+.help-text {
+  font-size: 12px;
+  color: #666;
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 3px solid #1976d2;
+}
+
+.help-text ul {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+}
+
+.help-text li {
+  margin: 4px 0;
+  font-family: monospace;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .input-group {
+    flex-direction: column;
+  }
+
+  .button-group {
+    width: 100%;
+  }
+
+  .btn-load,
+  .btn-clear {
+    flex: 1;
+  }
+
+  .video-selector-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
